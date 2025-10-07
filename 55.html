@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>聯絡我們 • 水果天堂</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#FFA726;--red:#FF7043;--black:#111;--muted:#FFF8E1;}
+body{margin:0;font-family:"Noto Sans TC";background:var(--muted);color:var(--black);}
+header{background:var(--orange);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;}
+nav a{margin:0 10px;color:var(--black);text-decoration:none;font-weight:700;}
+main{max-width:900px;margin:24px auto;padding:16px;}
+form{background:#fff;padding:16px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.04);}
+label{display:block;margin:10px 0 6px;}
+input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;}
+.btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;}
+</style>
+</head>
+<body>
+<header>
+  <div style="font-weight:700">水果天堂</div>
+  <nav>
+    <a href="index.html">首頁</a>
+    <a href="products.html">商品</a>
+    <a href="services.html">服務</a>
+    <a href="about.html">關於</a>
+    <a href="contact.html">聯絡</a>
+  </nav>
+</header>
+
+<main>
+<h1>聯絡我們 / 預約</h1>
+
+<form onsubmit="event.preventDefault(); alert('您的訊息已送出，我們將儘快與您聯絡！');">
+  <label>姓名</label>
+  <input required type="text" placeholder="您的姓名"/>
+  <label>電話</label>
+  <input required type="tel" placeholder="例如 09xx-xxx-xxx"/>
+  <label>服務項目</label>
+  <select>
+    <option>水果宅配</option>
+    <option>禮盒訂製</option>
+    <option>果園體驗</option>
+  </select>
+  <label>備註</label>
+  <textarea rows="4" placeholder="想告訴我們的事..."></textarea>
+  <button class="btn" type="submit">送出</button>
+</form>
+
+<section style="margin-top:16px">
+<h3>門市資訊</h3>
+<p>地址：臺北市示範路 123 號｜電話：02-1234-5678</p>
+</section>
+</main>
+
+<footer style="padding:18px;text-align:center;color:#555">© 2025 水果天堂</footer>
+</body>
+</html>
